@@ -1,6 +1,6 @@
 # Khasi–English Parallel Dataset
 
-**Maintainer:** Iakitbok Nongrum (daxler boi)  
+**Maintainer:** Iakitbok Nongrum (daxlerboi)  
 **Repository:** https://github.com/daxlerboi/Khasi-Tatoeba-Data
 
 ## Overview
